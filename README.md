@@ -49,18 +49,6 @@ gerard.freixas.com/
 └── .nojekyll               Indica a GitHub Pages que no processi el lloc amb Jekyll
 ```
 
-Tots els enllaços són **relatius**, així que la web funciona igual penjada en una subcarpeta que en un domini propi.
-
-## Publicació
-
-És un lloc estàtic: es serveix tal qual, sense compilar. El repositori es desplega a **Vercel** i també a **GitHub Pages**.
-
-## Per actualitzar el contingut
-
-- **Sobre mi, camí, projectes i contacte**: `index.html`. Els textos són en primera persona; edita'ls directament.
-- **Foto**: copia la imatge a `assets/img/` i descomenta el bloc `<figure class="portrait">` de la secció «Sobre mi» a `index.html`.
-- **Previsualització en compartir l'enllaç** (LinkedIn, xarxes): les etiquetes `og:*` de la capçalera dels dos HTML. La imatge `og:image` fa servir l'URL absolut de la web; **si canvies de domini, actualitza'l**. La imatge és `assets/img/og-cover.png` (1200 × 630).
-
 ## Llicències
 
 - Codi del repositori: © Gerard Freixas Matas.
